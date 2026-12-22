@@ -1,0 +1,13 @@
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+*.jou
+*.log
+*.str
+*.xsa
+*.bit
+*.xclbin
