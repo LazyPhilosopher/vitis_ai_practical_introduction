@@ -5,7 +5,7 @@
       "device": "xczu3eg-sbva484-1-i",
       "gen_directory": "../../../../xilinx_practical_introduction.gen/sources_1/bd/u96v2_cam",
       "name": "u96v2_cam",
-      "pfm_name": "vendor:lib:u96v2_cam:1.0",
+      "pfm_name": "thesis:ultra96v2:u96v2_cam:1.0",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "Hierarchical",
       "tool_version": "2023.2",
