@@ -1,0 +1,6 @@
+/* Facts about OUR platform. This file is included last, so it wins. */
+
+/* axi_intc_0/irq is wired to pl_ps_irq0[0], that is interrupt 89, active high */
+&axi_intc_0 {
+	interrupts = <0 89 4>;
+};

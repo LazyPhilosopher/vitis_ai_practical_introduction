@@ -13,3 +13,8 @@
 *.xclbin
 Practical introduction to the Xilinx Vitis-AI platform.pdf
 
+# PetaLinux: these come from Avnet's package and from the .xsa
+petalinux/project-spec/meta-avnet/
+petalinux/project-spec/hw-description/
+petalinux/project-spec/configs/.statistics
+*.log.old
