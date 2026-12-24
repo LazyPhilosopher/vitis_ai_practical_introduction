@@ -1,0 +1,6 @@
+# Services that start by themselves, although their package says no.
+# The first matching line wins, and the files are read in the order of their names.
+
+# does the work with the radio, for connman
+enable wpa_supplicant.service
+

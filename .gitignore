@@ -18,3 +18,4 @@ petalinux/project-spec/meta-avnet/
 petalinux/project-spec/hw-description/
 petalinux/project-spec/configs/.statistics
 *.log.old
+sw/build/
