@@ -4080,6 +4080,7 @@ CONFIG_Init-manager-systemd=y
 # user packages 
 #
 CONFIG_board-settings=y
+CONFIG_dpu-xclbin=y
 # CONFIG_gpio-demo is not set
 # CONFIG_peekpoke is not set
 

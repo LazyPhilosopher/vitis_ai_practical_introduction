@@ -19,3 +19,7 @@ petalinux/project-spec/hw-description/
 petalinux/project-spec/configs/.statistics
 *.log.old
 sw/build/
+
+# The DPU: everything that build.sh can make again
+hw/dpu/build/
+hw/dpu/.ipcache/

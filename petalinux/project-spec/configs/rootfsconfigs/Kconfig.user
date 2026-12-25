@@ -3,6 +3,10 @@ config board-settings
 	 bool "board-settings"
 	 help
 	
+config dpu-xclbin  
+	 bool "dpu-xclbin"
+	 help
+	
 config gpio-demo  
 	 bool "gpio-demo"
 	 help
